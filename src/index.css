@@ -1121,7 +1121,7 @@ html:lang(ja-JP) .hero__title {
 
 .about__photo {
   position: relative;
-  max-width: 320px;
+  max-width: 260px;
   width: 100%;
   justify-self: center;
 }
