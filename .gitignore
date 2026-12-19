@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+#Paths added by Azion CLI
+.edge/
+.vulcan
+.open-next
+
+# Local CVs (not used by the site)
+docs/
