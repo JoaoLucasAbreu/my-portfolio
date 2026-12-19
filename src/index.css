@@ -1547,10 +1547,9 @@ html:lang(ja-JP) .hero__title {
     min-height: auto;
   }
   .hero__globe {
-    order: -1;
     max-width: 440px;
     width: 100%;
-    margin: 0 auto -20px;
+    margin: 0 auto;
   }
   .stats {
     grid-template-columns: repeat(2, 1fr);
